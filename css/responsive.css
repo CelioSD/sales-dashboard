@@ -93,6 +93,7 @@
     .sidebar:first-child{
         margin-top: 0px;
         justify-content: center;
+        position: fixed;
 
     }
 
