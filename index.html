@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashboard de análise e gestão de vendas.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatsection.css">
+    <link rel="stylesheet" href="css/bottomgrid.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/dashboard_content.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- JavaSCript -->
+    <script type="module" src="js/script.js" defer></script>
+
+    <title>Dashboard</title>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- sidebar -->
+        <aside class="sidebar">
+            <div class="logotipo">
+                <h2>Sales<span>Hub</span></h2>
+                <button class="botao-menu" aria-label="Botão de menu">
+                    <i class="fi fi-rr-menu-burger"></i>
+                </button>
+          
+            </div>
+            <div class="aberto menu">
+
+                <nav class="sidebar-nav ">
+                    <p class="nav-title">MENU PRINCIPAL</p>
+                    <ul>
+                        <li>
+                            <a href="#" class="active">
+                                <span>Overview</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"><span>Vendas</span></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <span>Produtos</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"><span>Clientes</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><span>Relatórios</span></a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="sidebar-footer ">
+                    <a href="#">Definições</a>
+                    <a href="#">Ajuda</a>
+                </div>
+            </div>
+        </aside>
+
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Dashboard</h1>
+                    <p>Bem-vindo ao painel de vendas</p>
+                </div>
+
+                <div class="header-actions">
+                    <input type="search" id="search-input" placeholder="Pesquisar..." aria-label="Pesquisar vendas">
+                    <button type="button" id="notifications-btn" aria-label="Notificações">Notificações</button>
+                    <div class="user-profile">
+                        <span class="user-avatar">CD</span>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="dashboard-content">
+                <div class="page-heading">
+                    <div>
+                        <h2>Visão Geral</h2>
+                        <p>Acompanha o desempenho do teu negócio.</p>
+                    </div>
+                    <div class="date-filter">
+                        <label for="period-filter">Período:</label>
+                        <select id="period-filter">
+                            <option value="7" >Útimos 7 dias</option>
+                            <option value="30" >Últimos 30 dias</option>
+                            <option value="todas"selected>Todas as vendas</option>
+                        </select>
+
+                    </div>
+                </div>
+
+                <section class="kpi-grid" aria-label="Indicadores de vendas">
+                    <article class="kpi-card">
+                        <h3>Receita total</h3>
+                        <p id="total-receita">--</p>
+                        <span class="crescimento">A carregar...</span>
+                    </article>
+                    <article class="kpi-card">
+                        <h3>Total vendas</h3>
+                        <p id="total-vendas">--</p>
+                        <span class="crescimento">A carregar...</span>
+                    </article>
+                    <article class="kpi-card">
+                        <h3>Total de clientes</h3>
+                        <p id="total-clients">--</p>
+                        <span class="crescimento">A carregar...</span>
+                    </article>
+                    <article class="kpi-card">
+                        <h3>Ticket médio</h3>
+                        <p id="ticket-medio">--</p>
+                        <span class="crescimento">A carregar...</span>
+                    </article>
+
+                </section>
+
+                <!-- CHART SECTION -->
+                <section class="chart-section">
+                    <div class="section-harder">
+                        <div>
+                            <h2>Desempenho</h2>
+                            <p>Evolução de receita ao longo do tempo.</p>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="sales-chart"></canvas>
+                    </div>
+                </section>
+
+                <!-- BOTTOM GRID -->
+
+                <section class="botton-grid">
+                    <article class="content-card">
+                        <div class="section-harder">
+                            <h2>Produtos da API</h2>
+                        </div>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>PRODUTOS</th>
+                                        <th>UNIDADES</th>
+                                        <th>PREÇO</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="top-products">
+                                    <tr>
+                                        <td colspan="3">A carregar produtos...</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+
+                    <article class="content-card">
+                        <div class="section-header">
+                            <h2>Vendas recentes</h2>
+                        </div>
+
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Cliente</th>
+                                        <th>Data</th>
+                                        <th>Valor</th>
+                                        <!-- <th>Estado</th> -->
+                                    </tr>
+                                </thead>
+
+                                <tbody id="recent-sales">
+                                    <tr>
+                                        <td colspan="3"> A carregar vendar...</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <div id="sales-pagination" class="sales-pagination"></div>
+                        </div>
+
+                    </article>
+
+                </section>
+
+            </section>
+        </main>
+    </div>
+    
+</body>
+</html>

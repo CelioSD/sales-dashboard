@@ -1,0 +1,146 @@
+/* Variáveis e reset*/
+
+:root{
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --sidebar-color: #172554;
+    --sidebar-text: #cbd5e1;
+    --background-color: #f8fafc;
+    --surface-color: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+    --success-color: #16a34a;
+    --danger-color:  #dc2626;
+    --border-radius: 12px;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select{
+    font: inherit;
+}
+
+button{
+    cursor: pointer;
+}
+
+ul{
+    list-style: none;
+}
+
+/* Layout Principal */
+.dashboard-container{
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* Main content */
+.main-content{
+    flex: 2;
+    min-width: 0;
+}
+
+/* HEADER */
+.header{
+    /* min-height: 90px; */
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 35px;
+    gap: 20px;
+}
+
+.header-title h1{
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.header-title p{
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.header-actions{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-actions input{
+    width: 220px;
+    padding: 11px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+}
+
+.header-actions input:focus{
+    border-color: var(--primary-color);
+}
+
+.header-actions button{
+    padding: 11px 15px;
+    border: 1px solid var(--border-color);
+    background-color: white;
+    border-radius: 8px;
+    color: var(--text-primary);
+}
+
+.header-actions button:hover{
+    background-color: var(--background-color);
+}
+
+
+.user-profile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.user-avatar{
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #dbeafe;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.botao-menu{
+    display: none;
+}
+
+
+
+
+
+
+
+

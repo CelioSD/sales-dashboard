@@ -1,0 +1,106 @@
+/* Variáveis e reset*/
+
+:root{
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --sidebar-color: #172554;
+    --sidebar-text: #cbd5e1;
+    --background-color: #f8fafc;
+    --surface-color: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+    --success-color: #16a34a;
+    --danger-color:  #dc2626;
+    --border-radius: 12px;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+
+}
+
+
+/* Sidebar */
+
+.sidebar{
+    width: 180px;
+    background-color: var(--sidebar-color);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 18px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.aberto{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+.logotipo{
+    margin-bottom: 45px;
+    padding-left: 12px;
+}
+
+.logotipo h2{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logotipo span{
+    color: #60a5fa;
+}
+
+.nav-title{
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1;
+    color: #94a3b8;
+    margin: 0 0 15px 12px;
+}
+
+
+.sidebar-nav ul{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-nav a, .sidebar-footer a{
+    display: block;
+    padding: 13px 12px;
+    border-radius: 8px;
+    color: var(--sidebar-text);
+    transition: 0.2s ease;
+}
+
+.sidebar-nav a:hover, .sidebar-footer a:hover{
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+
+.sidebar-nav a:active{
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+}
+
+.sidebar-footer{
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+
+
+
+
+
+
+

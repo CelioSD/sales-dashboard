@@ -1,0 +1,74 @@
+/* Variáveis e reset*/
+
+:root{
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --sidebar-color: #172554;
+    --sidebar-text: #cbd5e1;
+    --background-color: #f8fafc;
+    --surface-color: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+    --success-color: #16a34a;
+    --danger-color:  #dc2626;
+    --border-radius: 12px;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+
+}
+
+
+.chart-section, .content-card{
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius:  var(--border-radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+}
+
+.chart-section{
+    margin-bottom: 22px;
+}
+
+.section-header h2{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.section-header p{
+    margin-top: 6px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.chart-container{
+    /* position: relative; */
+    height: 300px;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
